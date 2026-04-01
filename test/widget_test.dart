@@ -11,7 +11,7 @@ void main() {
     await tester.pump(const Duration(seconds: 2));
     await tester.pumpAndSettle();
 
-    expect(find.text('Sushi Restaurant App'), findsOneWidget);
+    expect(find.text('Saya Sushi Restaurant App'), findsOneWidget);
     expect(find.text('Categories'), findsOneWidget);
     expect(find.text('Featured Sushi'), findsOneWidget);
     expect(find.text('Salmon Nigiri'), findsOneWidget);
